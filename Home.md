@@ -11,4 +11,4 @@ This wiki describes how Gmacs can be used to develop size-based stock assessment
 - [ ] Describe the basic structure of the `gmacs.tpl` file and how to edit code and contribute to the project.
 - [ ] Write user guide for each section of the model: `starter.gm`, `data.gm`, `control.gm` and `forecast.gm`.
 - [ ] Explain use of the model and associate tools (with clean, run, get files etc.) 
-- [ ] Describe interpretation of outputs, including how to download, install, and use the R package. 
+- [ ] Describe interpretation of outputs, including how to download, install, and use the R package.
