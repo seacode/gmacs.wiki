@@ -1,1 +1,0 @@
-**Gmacs Version 1.1 due for release June 2014.**
