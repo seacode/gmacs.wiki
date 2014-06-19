@@ -1,5 +1,5 @@
 ## What is Gmacs?
-An R package based on AD (Automatic differentiation) for fitting latent variable models in statistics.
+An length-based stock assessment model designed for dealing with crustaceans.
 
 ## What can Gmacs do that distinguishes it from other assessment packages 
 
