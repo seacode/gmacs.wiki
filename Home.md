@@ -4,9 +4,9 @@ This user-guide describes how Gmacs can be used to develop size-based stock asse
 
 ## TODO
 - [x] Write introduction to Gmacs.
-- [ ] Describe the quick start download procedure.
+- [ ] Implement and describe a quick-start download procedure.
 - [x] Describe the basic set up of files, the executable program, and how to build from source. 
 - [ ] Describe the basic structure of the `gmacs.tpl` file and how to edit code and contribute to the project.
-- [ ] Write user guide for each section of the model: `starter.gm`, `data.gm`, `control.gm` and `forecast.gm`.
-- [ ] Explain use of the model and associate tools (with clean, run, get files etc.) 
+- [ ] Write user guide for each of the input files: `data.gm`, and `control.gm`.
+- [ ] Explain use of the model and associated tools via batch files or a makefile: clean, run, get files etc. 
 - [ ] Describe interpretation of outputs, including how to download, install, and use the R package.
