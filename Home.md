@@ -1,18 +1,20 @@
-# Overview
+# Gmacs: a size-based stock assessment modelling framework
 
-Gmacs is a size-based stock assessment modelling framework: an open source program to support the development of integrated assessment models for hard-to-age species, such as crabs. Gmacs is developed using AD Model Builder ([ADMB](http://http://admb-project.org/)) and so will build on any computer that can run ADMB. ADMB is free, open source, and available for Windows, Linux, MacOS, and Sun/SPARC. 
+## Overview
+
+Gmacs is an open source program designed to support the development of integrated assessment models for hard-to-age species, such as crabs. Gmacs is developed using AD Model Builder ([ADMB](http://http://admb-project.org/)) and so will build on any computer that can run ADMB. ADMB is free, open source, and available for Windows, Linux, MacOS, and Sun/SPARC. 
 
 ## Getting Started
 
-To build and run Gmacs, you'll need a recent version of ADMB ([Version 11.1](http://www.admb-project.org/downloads)). For Windows users, we reccommend downloading and installing ADMB with the easy-to-use [Windows Installer](http://www.admb-project.org/buildbot/documentation/QuickStartWindows.html)
+To build Gmacs, you'll need a recent version of ADMB ([Version 11.1](http://www.admb-project.org/downloads)). For Windows users, we reccommend installing ADMB with an easy-to-use [Windows Installer](http://www.admb-project.org/buildbot/documentation/QuickStartWindows.html)
 
 ### Easy Option
 
-First-time users and those with little-to-no ADMB experience can use this [handy makefile] to get started.
+First-time users should download this [handy makefile] to get started.
 
 ### Advanced Option
 
-Experienced ADMB users can download the Gmacs repository
+Experienced ADMB users can download the Gmacs repository as a [zip file]() and build it in a directory of their choosing.
 
 ### Developer Option
 
