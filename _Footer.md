@@ -1,1 +1,1 @@
-> **Gmacs Stock Assessment Modelling Framework**
+> **Gmacs: A Stock Assessment Modeling Framework**
