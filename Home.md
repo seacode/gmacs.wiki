@@ -12,7 +12,8 @@ The Gmacs framework can make use of a wide range of data sources for both male a
 
 ## TODO
 - [x] Write introduction to Gmacs.
-- [ ] Implement and describe a quick-start download procedure.
+- [x] Implement and describe a quick-start download procedure.
+- [x] Test quick start procedure for Windows and Mac.
 - [x] Describe the basic set up of files, the executable program, and how to build from source. 
 - [ ] Describe the basic structure of the `gmacs.tpl` file and how to edit code and contribute to the project.
 - [ ] Write user guide for each of the input files: `data.gm`, and `control.gm`.
