@@ -9,7 +9,7 @@ This Wiki is designed as a user- and developer-guide: it describes how Gmacs can
 The Gmacs framework can make use of a wide range of data sources for both male and female individuals, including survey and fishery indices of abundance and fishery and survey size-composition data. Data must be entered in the form of a text file, `model.dat`. Control of the model is achieved through the use a separate text file, `model.ctl`. Examples of data and control files are presented at the end of this guide.
 
 ## TODO
-- [+] Write introduction to Gmacs.
+- [x] Write introduction to Gmacs.
 - [x] Implement and describe a quick-start download procedure.
 - [x] Test quick start procedure for Windows and Mac.
 - [x] Describe the basic set up of files, the executable program, and how to build from source. 
