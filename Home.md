@@ -16,4 +16,3 @@ The Gmacs framework can make use of a wide range of data sources for both male a
 - [ ] Describe the basic structure of the `gmacs.tpl` file and how to edit code and contribute to the project.
 - [ ] Write user guide for each of the input files: `model.dat`, and `model.ctl`.
 - [ ] Explain use of the model and associated tools via batch files or a makefile: clean, run, get files etc. 
-- [x] Describe how to download, install, and use the R package.
