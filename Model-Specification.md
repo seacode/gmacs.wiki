@@ -1,7 +1,7 @@
 
 
 | Variable | Symbol | Type   | Description |
-| -------- |:------:|:------:|:-----------:|
+| -------- |:------:|:------:| ----------- |
 | styr     | t      | int    | start year  |
 | endyr    | t      | int    | end year    |
 | tstep    | NA     | double | time step   |
