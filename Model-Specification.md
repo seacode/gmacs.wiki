@@ -1,8 +1,17 @@
 
 
-| Variable | Symbol | Type | Description |
-| -------- |:------:|:----:|:-----------:|
-| styr     | 50     | 196  | v0/50       |
+| Variable | Symbol | Type   | Description |
+| -------- |:------:|:------:|:-----------:|
+| styr     | t      | int    | start year  |
+| endyr    | t      | int    | end year    |
+| tstep    | NA     | double | time step   |
+| ndata    |        | int    | number of data groups |
+| nsex     | s      | int    | number of sexes |
+| nshell   | v      | int    | number of shell conditions |
+| nmature  | m      | int    | number of maturity states |
+| nclass   | l      | int    | number of size classes in the model |
+| ncol     |        | int    | number of columns in N-matrix |
+
 
 
 
