@@ -1,4 +1,4 @@
-# Gmacs: a generic size-structured stock assessment model
+# Gmacs User Guide
 
 **Gmacs** is a generalized modelling framework for developing size-structured stock assessment models. Gmacs is an open source program developed using AD Model Builder ([ADMB](http://www.admb-project.org/)). Gmacs source files will therefore build on any computer that can run ADMB. ADMB is free, open source, and available for Windows, Linux, MacOS, and Sun/SPARC.
 
