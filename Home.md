@@ -14,4 +14,4 @@ There are four major components to the gmacs project:
   * The software manual (this Wiki)
   * [Model comparisons](https://github.com/seacode/gmacs/blob/develop/docs/bbrkc/bbrkc.pdf)
 
-This Wiki is designed as a software-manual and developer-guide: it describes how Gmacs can be used to develop size-based stock assessment models and provides details about the source code so that interested users can contribute to development.
+This Wiki is designed as a software manual and developer guide: it describes how Gmacs can be used to develop size-based stock assessment models and provides details about the source code so that interested users can contribute to development.
