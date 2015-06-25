@@ -1,4 +1,4 @@
-
+Model Variables
 
 | Variable | Symbol | Type   | Description |
 | -------- |:------:|:------:| ----------- |
