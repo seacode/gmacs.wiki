@@ -32,7 +32,7 @@ There are four major components to the gmacs project:
 * The code repository (https://github.com/seacode/gmacs)
 * Documentation
   * API (http://seacode.github.io/gmacs/)
-  * [General model description](https://github.com/seacode/gmacs/blob/develop/docs/developer/ModelDescription.pdf)
+  * [General model description](https://github.com/seacode/gmacs/blob/develop/docs/manuscript/GLBAM.pdf)
   * The software manual (this Wiki)
   * [Model comparisons](https://github.com/seacode/gmacs/blob/develop/docs/bbrkc/bbrkc.pdf)
 
